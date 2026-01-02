@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>GenericApiResponse</PackageId>
+    <Version>1.2.0</Version>
+    <Authors>Jenil Sojitra</Authors>
+    <Company>Chandra Solution</Company>
+    <Description>An industry-standard generic API response wrapper for .NET applications, providing consistency, traceability, and automated validation.</Description>
+    <PackageTags>API Response Wrapper Generic C# ASP.NET Core Middleware Filter Pagination TraceId</PackageTags>
+    <RepositoryUrl>https://github.com/JenilSojitra/GenericApiReponse</RepositoryUrl>
+    <PackageIcon>Images\logo.jpg</PackageIcon>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591</NoWarn> <!-- Disable warning for missing XML comments on some members if needed, but we aim for 100% -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="6.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Images\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Images\logo.jpg" Pack="true" Visible="false" PackagePath="Images\" />
+  </ItemGroup>
+
+</Project>
